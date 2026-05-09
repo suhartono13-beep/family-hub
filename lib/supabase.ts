@@ -1,3 +1,4 @@
+export const runtime = 'edge' // 这行告诉 Cloudflare 使用边缘模式运行
 // src/lib/supabase.ts
 import { createClient } from '@supabase/supabase-js'
 
