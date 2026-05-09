@@ -1,4 +1,5 @@
 'use client'
+export const runtime = 'edge' // 关键！添加这一行
 import { useState } from 'react'
 import { supabase } from '@/lib/supabase'
 import { useRouter } from 'next/navigation'
